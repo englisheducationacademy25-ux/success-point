@@ -1,0 +1,6 @@
+{
+  "name": "Success Point Educational Institute",
+  "description": "Success Point Educational Institute, Dhubri, Assam — Multi-district academic coaching, computer & vocational skill programs, online admissions, student & franchise portals, and certificate verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
